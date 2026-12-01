@@ -1,230 +1,1355 @@
-{
-  "app": "KYW Painel de Metas",
-  "version": 1,
-  "exportedAt": "2026-12-01T12:37:33.701Z",
-  "state": {
-    "days": [
-      {
-        "day": 1,
-        "cota": 3833.17,
-        "supercota": 4599.81,
-        "realizado": 59768,
-        "garantido": 0
+<!DOCTYPE html>
+<html lang="pt-BR" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KYW — Acompanhamento de Metas & Performance Diária</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            kyw: {
+              deep: '#070d1a',
+              navy: '#0b1426',
+              card: '#0f1c36',
+              border: '#1d3566',
+              blue: '#0047AB',
+              royal: '#1d63dc',
+              sky: '#38bdf8'
+            }
+          }
+        },
       },
-      {
-        "day": 2,
-        "cota": 11714.61,
-        "supercota": 14057.53,
-        "realizado": null,
-        "garantido": 0
-      },
-      {
-        "day": 3,
-        "cota": 13818.52,
-        "supercota": 16582.22,
-        "realizado": null,
-        "garantido": 0
-      },
-      {
-        "day": 4,
-        "cota": 8437.58,
-        "supercota": 10125.09,
-        "realizado": null,
-        "garantido": 0
-      },
-      {
-        "day": 5,
-        "cota": 7243.13,
-        "supercota": 8691.76,
-        "realizado": null,
-        "garantido": 0
-      },
-      {
-        "day": 6,
-        "cota": 7572,
-        "supercota": 9086.41,
-        "realizado": null,
-        "garantido": 0
-      },
-      {
-        "day": 7,
-        "cota": 6304.61,
-        "supercota": 7565.54,
-        "realizado": null,
-        "garantido": 0
-      },
-      {
-        "day": 8,
-        "cota": 6385.94,
-        "supercota": 7663.13,
-        "realizado": null,
-        "garantido": 0
-      },
-      {
-        "day": 9,
-        "cota": 8906.67,
-        "supercota": 10688.01,
-        "realizado": null,
-        "garantido": 0
-      },
-      {
-        "day": 10,
-        "cota": 17016.65,
-        "supercota": 20419.97,
-        "realizado": null,
-        "garantido": 0
-      },
-      {
-        "day": 11,
-        "cota": 10575.76,
-        "supercota": 12690.91,
-        "realizado": null,
-        "garantido": 0
-      },
-      {
-        "day": 12,
-        "cota": 8211.14,
-        "supercota": 9853.37,
-        "realizado": null,
-        "garantido": 0
-      },
-      {
-        "day": 13,
-        "cota": 8738.87,
-        "supercota": 10486.65,
-        "realizado": null,
-        "garantido": 0
-      },
-      {
-        "day": 14,
-        "cota": 8084.67,
-        "supercota": 9701.6,
-        "realizado": null,
-        "garantido": 0
-      },
-      {
-        "day": 15,
-        "cota": 8282.56,
-        "supercota": 9939.08,
-        "realizado": null,
-        "garantido": 0
-      },
-      {
-        "day": 16,
-        "cota": 8906.88,
-        "supercota": 10688.25,
-        "realizado": null,
-        "garantido": 0
-      },
-      {
-        "day": 17,
-        "cota": 17186.86,
-        "supercota": 20624.23,
-        "realizado": null,
-        "garantido": 0
-      },
-      {
-        "day": 18,
-        "cota": 10395.34,
-        "supercota": 12474.4,
-        "realizado": null,
-        "garantido": 0
-      },
-      {
-        "day": 19,
-        "cota": 8776.79,
-        "supercota": 10532.15,
-        "realizado": null,
-        "garantido": 0
-      },
-      {
-        "day": 20,
-        "cota": 9679.03,
-        "supercota": 11614.84,
-        "realizado": null,
-        "garantido": 25000
-      },
-      {
-        "day": 21,
-        "cota": 10012.08,
-        "supercota": 12014.49,
-        "realizado": null,
-        "garantido": 25000
-      },
-      {
-        "day": 22,
-        "cota": 13774.47,
-        "supercota": 16529.36,
-        "realizado": null,
-        "garantido": 25000
-      },
-      {
-        "day": 23,
-        "cota": 18051.98,
-        "supercota": 21662.38,
-        "realizado": null,
-        "garantido": 50000
-      },
-      {
-        "day": 24,
-        "cota": 30363.87,
-        "supercota": 36436.64,
-        "realizado": null,
-        "garantido": 50000
-      },
-      {
-        "day": 25,
-        "cota": 22929.79,
-        "supercota": 27515.75,
-        "realizado": null,
-        "garantido": 0
-      },
-      {
-        "day": 26,
-        "cota": 22843.39,
-        "supercota": 27412.06,
-        "realizado": null,
-        "garantido": 0
-      },
-      {
-        "day": 27,
-        "cota": 27420.58,
-        "supercota": 32904.69,
-        "realizado": null,
-        "garantido": 0
-      },
-      {
-        "day": 28,
-        "cota": 34944.25,
-        "supercota": 41933.1,
-        "realizado": null,
-        "garantido": 0
-      },
-      {
-        "day": 29,
-        "cota": 29588.82,
-        "supercota": 35506.59,
-        "realizado": null,
-        "garantido": 0
-      },
-      {
-        "day": 30,
-        "cota": 0,
-        "supercota": 0,
-        "realizado": null,
-        "garantido": 0
-      },
-      {
-        "day": 31,
-        "cota": 0,
-        "supercota": 0,
-        "realizado": null,
-        "garantido": 0
+    };
+  </script>
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #070d1a;
+      color: #f0f6ff;
+    }
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+    /* Custom scrollbar em tons de azul KYW */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0b1426;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #1d3566;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #2563eb;
+    }
+    input[type="text"]:focus {
+      outline: none;
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-[#070d1a] text-slate-100 antialiased selection:bg-[#0047AB]/40 selection:text-sky-200">
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden transform transition-all duration-300 translate-y-2 opacity-0">
+    <div class="flex items-center gap-2.5 rounded-xl border border-[#1d3566] bg-[#0f1c36]/95 px-4 py-3 text-sm font-medium text-slate-100 shadow-2xl backdrop-blur">
+      <span id="toast-icon" class="h-2.5 w-2.5 rounded-full bg-sky-400"></span>
+      <span id="toast-msg">Alterações salvas automaticamente</span>
+    </div>
+  </div>
+
+  <!-- Confirmation Modal (substitui confirm()) -->
+  <div id="confirm-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-[#040812]/80 p-4 backdrop-blur-sm">
+    <div class="w-full max-w-md rounded-2xl border border-[#1d3566] bg-[#0f1c36] p-6 shadow-2xl">
+      <h3 id="modal-title" class="text-lg font-bold text-white">Confirmar ação</h3>
+      <p id="modal-desc" class="mt-2 text-sm text-slate-300">Tem certeza que deseja continuar?</p>
+      <div class="mt-6 flex justify-end gap-3">
+        <button id="modal-cancel" class="rounded-xl border border-[#1d3566] bg-[#0b1426] px-4 py-2 text-sm font-medium text-slate-200 transition hover:bg-[#152647]">
+          Cancelar
+        </button>
+        <button id="modal-confirm" class="rounded-xl bg-[#0047AB] px-4 py-2 text-sm font-semibold text-white transition hover:bg-[#1d63dc]">
+          Confirmar
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-30 border-b border-[#1d3566]/80 bg-[#0b1426]/95 backdrop-blur-md">
+    <div class="mx-auto flex max-w-7xl flex-col gap-3 px-4 py-4 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
+      <div>
+        <div class="flex flex-wrap items-center gap-3">
+          <!-- Emblema SVG inline 100% autocontido da KYW (sem arquivo de imagem externo) -->
+          <div class="inline-flex items-center gap-2.5 rounded-xl border border-sky-400/30 bg-gradient-to-r from-[#0047AB] to-[#1d63dc] px-3 py-1.5 shadow-lg shadow-[#0047AB]/30" title="KYW">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 36" class="h-6 w-auto" role="img" aria-label="KYW">
+              <g fill="#ffffff" transform="skewX(-14)">
+                <!-- K -->
+                <path d="M10 4h6.8l-3.8 12.2L23.5 4h7.6L19 17.5 27.5 32h-8l-6.2-11.5L11.2 32H4.5L10 4z" />
+                <!-- Y -->
+                <path d="M35 4h7.2l3.8 11.4L54 4h7.2L49 20.2V32h-6.8V20.2L35 4z" />
+                <!-- W -->
+                <path d="M66 4h6.4l1.3 18.2L82 4h5.6l1.3 18.2L97.2 4h6.4L91.2 32h-6.4l-1.3-16.6L75.2 32h-6.4L66 4z" />
+              </g>
+            </svg>
+            <span class="hidden border-l border-white/25 pl-2.5 text-[11px] font-bold uppercase tracking-widest text-sky-100 sm:inline">
+              KYW
+            </span>
+          </div>
+
+          <div>
+            <div class="flex flex-wrap items-center gap-2">
+              <h1 class="text-lg font-bold tracking-tight text-white sm:text-xl">Painel de Metas & Performance Diária</h1>
+              <span class="rounded-full bg-sky-500/15 px-2.5 py-0.5 text-xs font-medium text-sky-300 ring-1 ring-inset ring-sky-400/30">
+                Salvo auto
+              </span>
+            </div>
+            <p class="mt-0.5 text-xs text-slate-300/80 sm:text-sm">
+              Edite as vendas realizadas e projeções garantidas para recalcular o ritmo diário em tempo real.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2">
+        <!-- Toggle Garantidos -->
+        <label class="flex cursor-pointer items-center gap-2.5 rounded-xl border border-[#1d3566] bg-[#0f1c36] px-3 py-2 text-xs font-medium text-slate-200 transition hover:border-blue-500/60 sm:text-sm">
+          <input id="toggle-guaranteed" type="checkbox" checked class="h-4 w-4 rounded border-[#2563eb] bg-[#0b1426] text-[#1d63dc] focus:ring-sky-400/40" />
+          <span>Considerar garantidos</span>
+          <span id="guaranteed-badge" class="rounded-md bg-sky-500/15 px-1.5 py-0.5 text-xs font-semibold text-sky-300 tabular-nums">R$ 175k</span>
+        </label>
+
+        <button id="btn-copy-summary" class="inline-flex items-center gap-1.5 rounded-xl bg-[#0047AB] px-3 py-2 text-xs font-semibold text-white shadow-md shadow-[#0047AB]/30 transition hover:bg-[#1d63dc] sm:text-sm">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          Copiar Resumo
+        </button>
+
+        <button id="btn-export-json" class="inline-flex items-center gap-1.5 rounded-xl border border-sky-500/40 bg-sky-500/15 px-3 py-2 text-xs font-semibold text-sky-300 transition hover:bg-sky-500/25 sm:text-sm">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Exportar Backup (.JSON)
+        </button>
+
+        <button id="btn-import-json" class="inline-flex items-center gap-1.5 rounded-xl border border-[#1d3566] bg-[#0f1c36] px-3 py-2 text-xs font-medium text-slate-200 transition hover:border-blue-500/60 hover:bg-[#152647] sm:text-sm">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-sky-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+          Importar Backup (.JSON)
+        </button>
+        <input id="input-import-json" type="file" accept=".json,application/json" class="hidden" />
+
+        <button id="btn-export" class="inline-flex items-center gap-1.5 rounded-xl border border-[#1d3566] bg-[#0f1c36] px-3 py-2 text-xs font-medium text-slate-200 transition hover:border-blue-500/60 hover:bg-[#152647] sm:text-sm">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-sky-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          Exportar CSV
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-7xl space-y-6 px-4 py-6 sm:px-6 lg:px-8">
+
+    <!-- Dica prática de segurança de dados -->
+    <div class="rounded-2xl border border-[#1d3566]/80 bg-[#0f1c36]/75 px-4 py-3 text-xs text-slate-300">
+      <strong class="font-semibold text-sky-300">KYW • Arquivo 100% Autocontido:</strong> Não depende de imagens externas. Tudo fica salvo automaticamente neste navegador (<code class="rounded bg-[#0b1426] px-1.5 py-0.5 text-sky-200">localStorage</code>). Para trocar de aparelho ou garantir cópia extra, baixe o <strong class="text-sky-300">Backup (.JSON)</strong>.
+    </div>
+
+    <!-- KPI Cards Grid -->
+    <section class="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
+      <!-- KPI 1: Total Vendido & Base Assegurada -->
+      <div class="rounded-2xl border border-[#1d3566] bg-[#0f1c36] p-5 shadow-lg shadow-black/25">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-semibold uppercase tracking-wider text-sky-300/80">Total Vendido (Realizado)</span>
+          <span id="kpi-days-count" class="rounded-lg bg-[#0b1426] px-2 py-0.5 text-xs font-medium text-sky-200 ring-1 ring-[#1d3566] tabular-nums">1 dia lançado</span>
+        </div>
+        <div id="kpi-total-sold" class="mt-2 text-2xl font-extrabold tracking-tight text-white tabular-nums sm:text-3xl">
+          R$ 59.768,00
+        </div>
+        <div class="mt-1.5 flex items-center justify-between rounded-lg bg-[#0b1426]/80 px-2.5 py-1 text-xs ring-1 ring-[#1d3566]/70">
+          <span class="text-slate-400">Base assegurada (c/ prev.):</span>
+          <span id="kpi-assured-base" class="font-semibold text-sky-300 tabular-nums">R$ 234.768,00</span>
+        </div>
+        <div class="mt-3 space-y-2">
+          <div>
+            <div class="flex justify-between text-xs text-slate-300">
+              <span>Cota (<span id="kpi-cota-total-label">R$ 400.000,01</span>)</span>
+              <span id="kpi-pct-cota" class="font-semibold text-sky-300 tabular-nums">14,94%</span>
+            </div>
+            <div class="mt-1 h-1.5 w-full overflow-hidden rounded-full bg-[#0b1426]">
+              <div id="bar-cota" class="h-full rounded-full bg-gradient-to-r from-[#0047AB] to-[#38bdf8] transition-all duration-300" style="width: 14.94%"></div>
+            </div>
+          </div>
+          <div>
+            <div class="flex justify-between text-xs text-slate-300">
+              <span>Supercota (<span id="kpi-super-total-label">R$ 480.000,01</span>)</span>
+              <span id="kpi-pct-super" class="font-semibold text-indigo-300 tabular-nums">12,45%</span>
+            </div>
+            <div class="mt-1 h-1.5 w-full overflow-hidden rounded-full bg-[#0b1426]">
+              <div id="bar-super" class="h-full rounded-full bg-gradient-to-r from-indigo-600 to-sky-400 transition-all duration-300" style="width: 12.45%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- KPI 2: Quanto Falta -->
+      <div class="rounded-2xl border border-[#1d3566] bg-[#0f1c36] p-5 shadow-lg shadow-black/25">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-semibold uppercase tracking-wider text-sky-300/80">Quanto Falta Atingir</span>
+          <span class="rounded-lg bg-[#0047AB]/40 px-2 py-0.5 text-xs font-medium text-sky-200 ring-1 ring-blue-500/30">Saldo</span>
+        </div>
+        <div class="mt-2 space-y-2.5">
+          <div class="rounded-xl bg-[#0b1426] p-2.5 ring-1 ring-[#1d3566]">
+            <div class="flex items-center justify-between text-xs text-slate-300">
+              <span>Para Cota</span>
+              <span id="kpi-rem-cota-proj" class="text-[11px] font-medium text-sky-300 tabular-nums">c/ garantidos: R$ 165.232,01</span>
+            </div>
+            <div id="kpi-rem-cota" class="mt-0.5 text-lg font-bold text-white tabular-nums">R$ 340.232,01</div>
+          </div>
+          <div class="rounded-xl bg-[#0b1426] p-2.5 ring-1 ring-[#1d3566]">
+            <div class="flex items-center justify-between text-xs text-slate-300">
+              <span>Para Supercota</span>
+              <span id="kpi-rem-super-proj" class="text-[11px] font-medium text-sky-300 tabular-nums">c/ garantidos: R$ 245.232,01</span>
+            </div>
+            <div id="kpi-rem-super" class="mt-0.5 text-lg font-bold text-slate-200 tabular-nums">R$ 420.232,01</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- KPI 3: Diferença Realizado vs Meta do Período -->
+      <div class="rounded-2xl border border-[#1d3566] bg-[#0f1c36] p-5 shadow-lg shadow-black/25">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-semibold uppercase tracking-wider text-sky-300/80">Diferença vs. Objetivo Real</span>
+          <span id="kpi-diff-badge" class="rounded-lg bg-emerald-500/15 px-2 py-0.5 text-xs font-semibold text-emerald-300">Acima</span>
+        </div>
+        <div id="kpi-diff-period" class="mt-2 text-2xl font-extrabold tracking-tight text-emerald-400 tabular-nums sm:text-3xl">
+          +R$ 55.934,83
+        </div>
+        <p id="kpi-diff-subtitle" class="mt-1 text-xs text-slate-300/80">
+          Realizado vs. Cota acumulada dos dias lançados (R$ 3.833,17)
+        </p>
+        <div class="mt-3 rounded-xl border border-[#1d3566] bg-[#0b1426] px-3 py-2 text-xs">
+          <div class="flex items-center justify-between">
+            <span class="text-slate-400">Bloco D26–D29 + D1 (R$ 118.630,21):</span>
+            <span id="kpi-diff-cycle" class="font-semibold text-rose-400 tabular-nums">-R$ 58.862,21</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- KPI 4: Ritmo Necessário por Dia Restante -->
+      <div class="rounded-2xl border border-[#1d3566] bg-[#0f1c36] p-5 shadow-lg shadow-black/25">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-semibold uppercase tracking-wider text-sky-300/80">Ritmo Diário Necessário</span>
+          <span id="kpi-open-days-badge" class="rounded-lg bg-sky-500/15 px-2 py-0.5 text-xs font-semibold text-sky-300 ring-1 ring-sky-400/30 tabular-nums">23 dias livres</span>
+        </div>
+        <div class="mt-2 space-y-2.5">
+          <div class="rounded-xl bg-[#0b1426] p-2.5 ring-1 ring-[#1d3566]">
+            <div class="flex items-center justify-between text-xs text-slate-300">
+              <span>Média/dia p/ Cota</span>
+              <span id="kpi-pace-cota-raw" class="text-[11px] text-slate-400 tabular-nums">sem garant.: R$ 12.151,14</span>
+            </div>
+            <div id="kpi-pace-cota" class="mt-0.5 text-lg font-bold text-sky-300 tabular-nums">R$ 7.184,00 / dia</div>
+          </div>
+          <div class="rounded-xl bg-[#0b1426] p-2.5 ring-1 ring-[#1d3566]">
+            <div class="flex items-center justify-between text-xs text-slate-300">
+              <span>Média/dia p/ Supercota</span>
+              <span id="kpi-pace-super-raw" class="text-[11px] text-slate-400 tabular-nums">sem garant.: R$ 15.008,29</span>
+            </div>
+            <div id="kpi-pace-super" class="mt-0.5 text-lg font-bold text-indigo-300 tabular-nums">R$ 10.662,26 / dia</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chart Section -->
+    <section class="rounded-2xl border border-[#1d3566] bg-[#0f1c36] p-5 shadow-lg shadow-black/25 sm:p-6">
+      <div class="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
+        <div>
+          <h2 class="text-base font-bold text-white sm:text-lg">Evolução de Vendas vs. Objetivos KYW</h2>
+          <p class="text-xs text-slate-300/80">
+            A linha tracejada ajusta automaticamente o ritmo diário necessário nos dias livres conforme o foco escolhido.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2 self-start">
+          <!-- Seletor de Foco: Cota vs Supercota -->
+          <div class="flex items-center gap-1 rounded-xl border border-[#1d3566] bg-[#0b1426] p-1">
+            <button id="focus-cota" class="rounded-lg bg-[#0047AB] px-3 py-1.5 text-xs font-semibold text-white transition">
+              Foco: Cota
+            </button>
+            <button id="focus-super" class="rounded-lg px-3 py-1.5 text-xs font-semibold text-slate-400 transition hover:text-slate-200">
+              Foco: Supercota
+            </button>
+          </div>
+
+          <!-- Alternador Visão Diária vs Acumulada -->
+          <div class="flex items-center gap-1 rounded-xl border border-[#1d3566] bg-[#0b1426] p-1">
+            <button id="view-daily" class="rounded-lg bg-[#1d63dc] px-3 py-1.5 text-xs font-semibold text-white transition">
+              Visão Diária
+            </button>
+            <button id="view-cumulative" class="rounded-lg px-3 py-1.5 text-xs font-semibold text-slate-400 transition hover:text-slate-200">
+              Visão Acumulada
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="relative mt-5 h-[320px] w-full sm:h-[380px]">
+        <canvas id="salesChart"></canvas>
+      </div>
+    </section>
+
+    <!-- Controls & Quick Entry Bar -->
+    <section class="flex flex-col gap-4 rounded-2xl border border-[#1d3566] bg-[#0f1c36] p-5 shadow-lg shadow-black/25 lg:flex-row lg:items-center lg:justify-between">
+      <div class="flex flex-col gap-3 sm:flex-row sm:items-center">
+        <div>
+          <label for="prior-balance" class="block text-xs font-semibold uppercase tracking-wider text-sky-300/80">
+            Saldo Anterior (antes do Dia 1)
+          </label>
+          <p class="text-[11px] text-slate-400">Opcional: se quiser separar o acumulado de D26–D30 do Dia 1</p>
+        </div>
+        <div class="relative w-full sm:w-44">
+          <span class="pointer-events-none absolute inset-y-0 left-3 flex items-center text-xs font-medium text-sky-400">R$</span>
+          <input
+            id="prior-balance"
+            type="text"
+            inputmode="decimal"
+            value="0,00"
+            class="w-full rounded-xl border border-[#1d3566] bg-[#0b1426] py-2 pl-9 pr-3 text-right text-sm font-semibold text-white tabular-nums transition focus:border-sky-400"
+          />
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2.5">
+        <button id="btn-clear-sales" class="rounded-xl border border-[#1d3566] bg-[#0b1426] px-3.5 py-2 text-xs font-semibold text-slate-200 transition hover:border-blue-500/60 hover:bg-[#152647] sm:text-sm">
+          Zerar Realizados
+        </button>
+        <button id="btn-reset-default" class="rounded-xl border border-rose-500/35 bg-rose-500/10 px-3.5 py-2 text-xs font-semibold text-rose-300 transition hover:bg-rose-500/20 sm:text-sm">
+          Restaurar Padrão
+        </button>
+      </div>
+    </section>
+
+    <!-- Daily Editable Table -->
+    <section class="overflow-hidden rounded-2xl border border-[#1d3566] bg-[#0f1c36] shadow-lg shadow-black/25">
+      <div class="flex flex-col gap-2 border-b border-[#1d3566] px-5 py-4 sm:flex-row sm:items-center sm:justify-between">
+        <div>
+          <h2 class="text-base font-bold text-white sm:text-lg">Lançamento Diário (Dias 1 a 31)</h2>
+          <p class="text-xs text-slate-300/80">
+            Digite os valores usando vírgula ou ponto (ex: <code class="rounded bg-[#0b1426] px-1 py-0.5 text-sky-200">12450,80</code>). Pressione <kbd class="rounded bg-[#0b1426] px-1.5 py-0.5 text-[11px] text-sky-200">Enter</kbd> para ir ao próximo dia.
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center gap-3 text-xs text-slate-300">
+          <span class="flex items-center gap-1.5"><span class="h-2.5 w-2.5 rounded-full bg-emerald-400"></span> Bateu Supercota</span>
+          <span class="flex items-center gap-1.5"><span class="h-2.5 w-2.5 rounded-full bg-sky-400"></span> Bateu Cota</span>
+          <span class="flex items-center gap-1.5"><span class="h-2.5 w-2.5 rounded-full bg-blue-400"></span> Garantido</span>
+        </div>
+      </div>
+
+      <div class="overflow-x-auto">
+        <table class="w-full border-collapse text-left text-sm">
+          <thead>
+            <tr class="border-b border-[#1d3566] bg-[#0b1426] text-xs font-semibold uppercase tracking-wider text-sky-300/80">
+              <th class="px-4 py-3.5">Dia</th>
+              <th class="px-4 py-3.5 text-right">Cota (R$)</th>
+              <th class="px-4 py-3.5 text-right">Supercota (R$)</th>
+              <th class="px-4 py-3.5 text-right">Venda Realizada (R$)</th>
+              <th class="px-4 py-3.5 text-right">Garantido / Previsto (R$)</th>
+              <th class="px-4 py-3.5 text-right">Diferença (Real - Cota)</th>
+              <th class="px-4 py-3.5 text-center">Status</th>
+            </tr>
+          </thead>
+          <tbody id="days-tbody" class="divide-y divide-[#1d3566]/60 tabular-nums">
+            <!-- Linhas geradas via JS -->
+          </tbody>
+          <tfoot>
+            <tr class="border-t-2 border-[#2563eb]/60 bg-[#0b1426] font-bold text-white tabular-nums">
+              <td class="px-4 py-4">TOTAL</td>
+              <td id="foot-cota" class="px-4 py-4 text-right text-sky-300">R$ 400.000,01</td>
+              <td id="foot-super" class="px-4 py-4 text-right text-indigo-300">R$ 480.000,01</td>
+              <td id="foot-real" class="px-4 py-4 text-right text-emerald-400">R$ 59.768,00</td>
+              <td id="foot-guar" class="px-4 py-4 text-right text-sky-300">R$ 175.000,00</td>
+              <td id="foot-diff" class="px-4 py-4 text-right">-R$ 340.232,01</td>
+              <td class="px-4 py-4 text-center text-xs text-slate-400">31 dias</td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Rodapé institucional KYW -->
+  <footer class="mt-8 border-t border-[#1d3566]/70 bg-[#0b1426]/80 py-5">
+    <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 text-xs text-slate-400 sm:flex-row sm:px-6 lg:px-8">
+      <div class="flex items-center gap-2">
+        <span class="inline-block h-2 w-2 rounded-full bg-[#1d63dc]"></span>
+        <span class="font-semibold tracking-wide text-sky-300">KYW • Controle de Metas Diárias</span>
+      </div>
+      <span>Arquivo único autocontido • Pronto para GitHub Pages</span>
+    </div>
+  </footer>
+
+  <script>
+    // Dados originais exatos da planilha da loja (Dias 1 a 31)
+    const INITIAL_DAYS = [
+      { day: 1,  cota: 3833.17,  supercota: 4599.81,  realizado: 59768.00, garantido: 0 },
+      { day: 2,  cota: 11714.61, supercota: 14057.53, realizado: null,     garantido: 0 },
+      { day: 3,  cota: 13818.52, supercota: 16582.22, realizado: null,     garantido: 0 },
+      { day: 4,  cota: 8437.58,  supercota: 10125.09, realizado: null,     garantido: 0 },
+      { day: 5,  cota: 7243.13,  supercota: 8691.76,  realizado: null,     garantido: 0 },
+      { day: 6,  cota: 7572.00,  supercota: 9086.41,  realizado: null,     garantido: 0 },
+      { day: 7,  cota: 6304.61,  supercota: 7565.54,  realizado: null,     garantido: 0 },
+      { day: 8,  cota: 6385.94,  supercota: 7663.13,  realizado: null,     garantido: 0 },
+      { day: 9,  cota: 8906.67,  supercota: 10688.01, realizado: null,     garantido: 0 },
+      { day: 10, cota: 17016.65, supercota: 20419.97, realizado: null,     garantido: 0 },
+      { day: 11, cota: 10575.76, supercota: 12690.91, realizado: null,     garantido: 0 },
+      { day: 12, cota: 8211.14,  supercota: 9853.37,  realizado: null,     garantido: 0 },
+      { day: 13, cota: 8738.87,  supercota: 10486.65, realizado: null,     garantido: 0 },
+      { day: 14, cota: 8084.67,  supercota: 9701.60,  realizado: null,     garantido: 0 },
+      { day: 15, cota: 8282.56,  supercota: 9939.08,  realizado: null,     garantido: 0 },
+      { day: 16, cota: 8906.88,  supercota: 10688.25, realizado: null,     garantido: 0 },
+      { day: 17, cota: 17186.86, supercota: 20624.23, realizado: null,     garantido: 0 },
+      { day: 18, cota: 10395.34, supercota: 12474.40, realizado: null,     garantido: 0 },
+      { day: 19, cota: 8776.79,  supercota: 10532.15, realizado: null,     garantido: 0 },
+      { day: 20, cota: 9679.03,  supercota: 11614.84, realizado: null,     garantido: 25000.00 },
+      { day: 21, cota: 10012.08, supercota: 12014.49, realizado: null,     garantido: 25000.00 },
+      { day: 22, cota: 13774.47, supercota: 16529.36, realizado: null,     garantido: 25000.00 },
+      { day: 23, cota: 18051.98, supercota: 21662.38, realizado: null,     garantido: 50000.00 },
+      { day: 24, cota: 30363.87, supercota: 36436.64, realizado: null,     garantido: 50000.00 },
+      { day: 25, cota: 22929.79, supercota: 27515.75, realizado: null,     garantido: 0 },
+      { day: 26, cota: 22843.39, supercota: 27412.06, realizado: null,     garantido: 0 },
+      { day: 27, cota: 27420.58, supercota: 32904.69, realizado: null,     garantido: 0 },
+      { day: 28, cota: 34944.25, supercota: 41933.10, realizado: null,     garantido: 0 },
+      { day: 29, cota: 29588.82, supercota: 35506.59, realizado: null,     garantido: 0 },
+      { day: 30, cota: 0.00,     supercota: 0.00,     realizado: null,     garantido: 0 },
+      { day: 31, cota: 0.00,     supercota: 0.00,     realizado: null,     garantido: 0 }
+    ];
+
+    const STORAGE_KEY = 'loja_metas_dashboard_v1';
+
+    let state = {
+      days: JSON.parse(JSON.stringify(INITIAL_DAYS)),
+      priorBalance: 0,
+      useGuaranteed: true,
+      chartMode: 'daily', // 'daily' | 'cumulative'
+      chartFocus: 'cota'  // 'cota' | 'supercota'
+    };
+
+    let chartInstance = null;
+    let toastTimeout = null;
+
+    // Formatação em Real Brasileiro
+    const brl = new Intl.NumberFormat('pt-BR', {
+      style: 'currency',
+      currency: 'BRL',
+      minimumFractionDigits: 2,
+      maximumFractionDigits: 2
+    });
+
+    const numBr = new Intl.NumberFormat('pt-BR', {
+      minimumFractionDigits: 2,
+      maximumFractionDigits: 2
+    });
+
+    function formatBRL(val) {
+      return brl.format(val || 0);
+    }
+
+    function formatSignedBRL(val) {
+      const prefix = val > 0.004 ? '+' : '';
+      return prefix + brl.format(val || 0);
+    }
+
+    function formatInputVal(val) {
+      if (val === null || val === undefined || val === '') return '';
+      return numBr.format(val);
+    }
+
+    // Faz parse seguro de números digitados no formato BR ou US (ex: "12.345,67" ou "12345.67")
+    function parseLocaleNumber(str) {
+      if (str === null || str === undefined) return null;
+      const cleaned = String(str).trim().replace(/[^\d,.-]/g, '');
+      if (cleaned === '' || cleaned === '-') return null;
+
+      let normalized = cleaned;
+      if (cleaned.includes(',') && cleaned.includes('.')) {
+        // Assume ponto como milhar e vírgula como decimal
+        normalized = cleaned.replace(/\./g, '').replace(',', '.');
+      } else if (cleaned.includes(',')) {
+        normalized = cleaned.replace(',', '.');
       }
-    ],
-    "priorBalance": 0,
-    "useGuaranteed": true,
-    "chartMode": "daily",
-    "chartFocus": "cota"
-  }
-}
+      const parsed = parseFloat(normalized);
+      return Number.isFinite(parsed) ? Math.max(0, parsed) : null;
+    }
+
+    // Carregar do localStorage
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed.days) && parsed.days.length === 31) {
+            state.days = parsed.days;
+          }
+          if (typeof parsed.priorBalance === 'number') {
+            state.priorBalance = parsed.priorBalance;
+          }
+          if (typeof parsed.useGuaranteed === 'boolean') {
+            state.useGuaranteed = parsed.useGuaranteed;
+          }
+          if (parsed.chartMode === 'daily' || parsed.chartMode === 'cumulative') {
+            state.chartMode = parsed.chartMode;
+          }
+          if (parsed.chartFocus === 'cota' || parsed.chartFocus === 'supercota') {
+            state.chartFocus = parsed.chartFocus;
+          }
+        }
+      } catch (e) {
+        console.warn('Erro ao ler localStorage:', e);
+      }
+    }
+
+    function saveState(showNotify = false) {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        if (showNotify) {
+          showToast('Salvo automaticamente no navegador');
+        }
+      } catch (e) {
+        console.warn('Erro ao salvar no localStorage:', e);
+      }
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const msg = document.getElementById('toast-msg');
+      msg.textContent = message;
+      toast.classList.remove('hidden');
+      requestAnimationFrame(() => {
+        toast.classList.remove('translate-y-2', 'opacity-0');
+      });
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.add('translate-y-2', 'opacity-0');
+        setTimeout(() => toast.classList.add('hidden'), 300);
+      }, 2200);
+    }
+
+    // Modal de confirmação customizado
+    function askConfirmation(title, desc, onConfirm) {
+      const modal = document.getElementById('confirm-modal');
+      document.getElementById('modal-title').textContent = title;
+      document.getElementById('modal-desc').textContent = desc;
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+
+      const btnCancel = document.getElementById('modal-cancel');
+      const btnConfirm = document.getElementById('modal-confirm');
+
+      const close = () => {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      };
+
+      btnCancel.onclick = close;
+      btnConfirm.onclick = () => {
+        close();
+        onConfirm();
+      };
+    }
+
+    // Cálculo centralizado de todos os indicadores
+    function calculateMetrics() {
+      let totalCota = 0;
+      let totalSuper = 0;
+      let totalSalesDays = 0;
+      let daysWithSalesCount = 0;
+      let cotaOfFilledDays = 0;
+      let superOfFilledDays = 0;
+
+      // Garantidos apenas para dias que AINDA NÃO possuem venda realizada lançada
+      let activeGuaranteedTotal = 0;
+      let openActiveDaysWithoutGuaranteed = 0;
+      let openActiveDaysTotal = 0;
+
+      state.days.forEach((d) => {
+        totalCota += d.cota;
+        totalSuper += d.supercota;
+
+        const hasSale = d.realizado !== null && d.realizado !== undefined;
+        if (hasSale) {
+          totalSalesDays += d.realizado;
+          daysWithSalesCount++;
+          cotaOfFilledDays += d.cota;
+          superOfFilledDays += d.supercota;
+        } else {
+          // Dia ainda pendente de venda
+          const isGuaranteedDay = state.useGuaranteed && d.garantido > 0;
+          if (isGuaranteedDay) {
+            activeGuaranteedTotal += d.garantido;
+          } else if (d.cota > 0) {
+            openActiveDaysWithoutGuaranteed++;
+          }
+          if (d.cota > 0) {
+            openActiveDaysTotal++;
+          }
+        }
+      });
+
+      const totalSold = (state.priorBalance || 0) + totalSalesDays;
+
+      // Percentuais
+      const pctCota = totalCota > 0 ? (totalSold / totalCota) * 100 : 0;
+      const pctSuper = totalSuper > 0 ? (totalSold / totalSuper) * 100 : 0;
+
+      // Quanto falta absoluto
+      const remCotaRaw = Math.max(0, totalCota - totalSold);
+      const remSuperRaw = Math.max(0, totalSuper - totalSold);
+
+      // Quanto falta descontando os dias garantidos futuros
+      const remCotaAfterGuar = Math.max(0, totalCota - totalSold - activeGuaranteedTotal);
+      const remSuperAfterGuar = Math.max(0, totalSuper - totalSold - activeGuaranteedTotal);
+
+      // Diferença até o momento (Realizado vs Cota dos dias preenchidos)
+      const diffPeriodCota = totalSold - cotaOfFilledDays;
+
+      // Ciclo específico mencionado pelo usuário (D26 + D27 + D28 + D29 + D1 = R$ 118.630,21)
+      const cycleDays = [26, 27, 28, 29, 1];
+      const cycleCotaSum = state.days
+        .filter((d) => cycleDays.includes(d.day))
+        .reduce((acc, d) => acc + d.cota, 0);
+      const diffCycle = totalSold - cycleCotaSum;
+
+      // Ritmo necessário por dia livre
+      const denomDays = state.useGuaranteed ? openActiveDaysWithoutGuaranteed : openActiveDaysTotal;
+      const paceCota = denomDays > 0 ? (state.useGuaranteed ? remCotaAfterGuar : remCotaRaw) / denomDays : 0;
+      const paceSuper = denomDays > 0 ? (state.useGuaranteed ? remSuperAfterGuar : remSuperRaw) / denomDays : 0;
+
+      // Ritmo bruto sem considerar garantidos (para referência)
+      const paceCotaRaw = openActiveDaysTotal > 0 ? remCotaRaw / openActiveDaysTotal : 0;
+      const paceSuperRaw = openActiveDaysTotal > 0 ? remSuperRaw / openActiveDaysTotal : 0;
+
+      const assuredBase = totalSold + activeGuaranteedTotal;
+
+      return {
+        totalCota,
+        totalSuper,
+        totalSold,
+        assuredBase,
+        daysWithSalesCount,
+        cotaOfFilledDays,
+        superOfFilledDays,
+        activeGuaranteedTotal,
+        openActiveDaysWithoutGuaranteed,
+        openActiveDaysTotal,
+        denomDays,
+        pctCota,
+        pctSuper,
+        remCotaRaw,
+        remSuperRaw,
+        remCotaAfterGuar,
+        remSuperAfterGuar,
+        diffPeriodCota,
+        cycleCotaSum,
+        diffCycle,
+        paceCota,
+        paceSuper,
+        paceCotaRaw,
+        paceSuperRaw
+      };
+    }
+
+    // Atualiza os cards KPI e rodapé
+    function updateUI() {
+      const m = calculateMetrics();
+
+      // Badge no header
+      document.getElementById('guaranteed-badge').textContent = formatBRL(m.activeGuaranteedTotal);
+
+      // KPI 1: Total Vendido
+      document.getElementById('kpi-total-sold').textContent = formatBRL(m.totalSold);
+      document.getElementById('kpi-assured-base').textContent = formatBRL(m.assuredBase);
+      document.getElementById('kpi-days-count').textContent =
+        m.daysWithSalesCount === 1 ? '1 dia lançado' : `${m.daysWithSalesCount} dias lançados`;
+      document.getElementById('kpi-cota-total-label').textContent = formatBRL(m.totalCota);
+      document.getElementById('kpi-super-total-label').textContent = formatBRL(m.totalSuper);
+      document.getElementById('kpi-pct-cota').textContent = `${m.pctCota.toFixed(2).replace('.', ',')}%`;
+      document.getElementById('kpi-pct-super').textContent = `${m.pctSuper.toFixed(2).replace('.', ',')}%`;
+      document.getElementById('bar-cota').style.width = `${Math.min(100, m.pctCota)}%`;
+      document.getElementById('bar-super').style.width = `${Math.min(100, m.pctSuper)}%`;
+
+      // KPI 2: Quanto Falta
+      document.getElementById('kpi-rem-cota').textContent = formatBRL(m.remCotaRaw);
+      document.getElementById('kpi-rem-super').textContent = formatBRL(m.remSuperRaw);
+      document.getElementById('kpi-rem-cota-proj').textContent = state.useGuaranteed
+        ? `c/ garantidos: ${formatBRL(m.remCotaAfterGuar)}`
+        : 'garantidos desativados';
+      document.getElementById('kpi-rem-super-proj').textContent = state.useGuaranteed
+        ? `c/ garantidos: ${formatBRL(m.remSuperAfterGuar)}`
+        : 'garantidos desativados';
+
+      // KPI 3: Diferença vs Meta
+      const diffEl = document.getElementById('kpi-diff-period');
+      const diffBadge = document.getElementById('kpi-diff-badge');
+      diffEl.textContent = formatSignedBRL(m.diffPeriodCota);
+      if (m.diffPeriodCota >= 0) {
+        diffEl.className = 'mt-2 text-2xl font-extrabold tracking-tight text-emerald-400 tabular-nums sm:text-3xl';
+        diffBadge.textContent = 'Acima da cota';
+        diffBadge.className = 'rounded-lg bg-emerald-500/15 px-2 py-0.5 text-xs font-semibold text-emerald-400';
+      } else {
+        diffEl.className = 'mt-2 text-2xl font-extrabold tracking-tight text-rose-400 tabular-nums sm:text-3xl';
+        diffBadge.textContent = 'Abaixo da cota';
+        diffBadge.className = 'rounded-lg bg-rose-500/15 px-2 py-0.5 text-xs font-semibold text-rose-400';
+      }
+      document.getElementById('kpi-diff-subtitle').textContent =
+        `Realizado vs. Cota dos ${m.daysWithSalesCount} dia(s) lançado(s) (${formatBRL(m.cotaOfFilledDays)})`;
+
+      const cycleEl = document.getElementById('kpi-diff-cycle');
+      cycleEl.textContent = formatSignedBRL(m.diffCycle);
+      cycleEl.className = m.diffCycle >= 0
+        ? 'font-semibold text-emerald-400 tabular-nums'
+        : 'font-semibold text-rose-400 tabular-nums';
+
+      // KPI 4: Ritmo Diário Necessário
+      document.getElementById('kpi-open-days-badge').textContent =
+        `${m.denomDays} ${m.denomDays === 1 ? 'dia livre' : 'dias livres'}`;
+      document.getElementById('kpi-pace-cota').textContent = `${formatBRL(m.paceCota)} / dia`;
+      document.getElementById('kpi-pace-super').textContent = `${formatBRL(m.paceSuper)} / dia`;
+      document.getElementById('kpi-pace-cota-raw').textContent = `sem garant.: ${formatBRL(m.paceCotaRaw)}`;
+      document.getElementById('kpi-pace-super-raw').textContent = `sem garant.: ${formatBRL(m.paceSuperRaw)}`;
+
+      // Rodapé da tabela
+      const totalGuarAll = state.days.reduce((acc, d) => acc + (d.garantido || 0), 0);
+      document.getElementById('foot-cota').textContent = formatBRL(m.totalCota);
+      document.getElementById('foot-super').textContent = formatBRL(m.totalSuper);
+      document.getElementById('foot-real').textContent = formatBRL(m.totalSold);
+      document.getElementById('foot-guar').textContent = formatBRL(totalGuarAll);
+
+      const footDiff = document.getElementById('foot-diff');
+      const totalDiff = m.totalSold - m.totalCota;
+      footDiff.textContent = formatSignedBRL(totalDiff);
+      footDiff.className = totalDiff >= 0 ? 'px-4 py-4 text-right text-emerald-400' : 'px-4 py-4 text-right text-rose-400';
+
+      updateChart(m);
+    }
+
+    // Atualiza ou cria o gráfico Chart.js
+    function updateChart(m) {
+      const labels = state.days.map((d) => `D${d.day}`);
+      const cotaSeries = [];
+      const superSeries = [];
+      const realSeries = [];
+      const projSeries = [];
+
+      const activePace = state.chartFocus === 'supercota' ? m.paceSuper : m.paceCota;
+      const focusLabel = state.chartFocus === 'supercota' ? 'Supercota' : 'Cota';
+
+      let accCota = 0;
+      let accSuper = 0;
+      let accReal = state.priorBalance || 0;
+      let accProj = state.priorBalance || 0;
+
+      state.days.forEach((d) => {
+        const hasSale = d.realizado !== null && d.realizado !== undefined;
+        let projectedDayVal = 0;
+
+        if (hasSale) {
+          projectedDayVal = d.realizado;
+        } else if (state.useGuaranteed && d.garantido > 0) {
+          projectedDayVal = d.garantido;
+        } else if (d.cota > 0) {
+          projectedDayVal = activePace;
+        } else {
+          projectedDayVal = 0;
+        }
+
+        if (state.chartMode === 'daily') {
+          cotaSeries.push(d.cota);
+          superSeries.push(d.supercota);
+          realSeries.push(hasSale ? d.realizado : null);
+          projSeries.push(hasSale ? null : projectedDayVal);
+        } else {
+          accCota += d.cota;
+          accSuper += d.supercota;
+          cotaSeries.push(accCota);
+          superSeries.push(accSuper);
+
+          if (hasSale) {
+            accReal += d.realizado;
+            realSeries.push(accReal);
+          } else {
+            realSeries.push(null);
+          }
+
+          accProj += projectedDayVal;
+          projSeries.push(accProj);
+        }
+      });
+
+      const ctx = document.getElementById('salesChart').getContext('2d');
+
+      const datasets = [
+        {
+          label: state.chartMode === 'daily' ? 'Venda Realizada' : 'Realizado Acumulado',
+          data: realSeries,
+          borderColor: '#10b981',
+          backgroundColor: 'rgba(16, 185, 129, 0.18)',
+          borderWidth: 3,
+          pointRadius: 5,
+          pointHoverRadius: 7,
+          pointBackgroundColor: '#10b981',
+          pointBorderColor: '#070d1a',
+          pointBorderWidth: 2,
+          tension: 0.25,
+          spanGaps: false,
+          order: 1
+        },
+        {
+          label: state.chartMode === 'daily'
+            ? `Ritmo Necessário / Garantido (p/ ${focusLabel})`
+            : `Projeção Acumulada (Meta ${focusLabel})`,
+          data: projSeries,
+          borderColor: '#38bdf8',
+          backgroundColor: 'rgba(56, 189, 248, 0.12)',
+          borderWidth: 2.5,
+          borderDash: [5, 4],
+          pointRadius: 3.5,
+          pointHoverRadius: 6,
+          pointBackgroundColor: '#38bdf8',
+          tension: 0.2,
+          spanGaps: true,
+          order: 2
+        },
+        {
+          label: state.chartMode === 'daily' ? 'Cota Original' : 'Cota Acumulada',
+          data: cotaSeries,
+          borderColor: '#2563eb',
+          backgroundColor: 'rgba(37, 99, 235, 0.12)',
+          borderWidth: 2,
+          borderDash: [6, 4],
+          pointRadius: 2.5,
+          pointHoverRadius: 5,
+          tension: 0.25,
+          fill: state.chartMode === 'cumulative',
+          order: 3
+        },
+        {
+          label: state.chartMode === 'daily' ? 'Supercota Original' : 'Supercota Acumulada',
+          data: superSeries,
+          borderColor: '#818cf8',
+          backgroundColor: 'transparent',
+          borderWidth: 2,
+          borderDash: [2, 4],
+          pointRadius: 2,
+          pointHoverRadius: 5,
+          tension: 0.25,
+          order: 4
+        }
+      ];
+
+      if (chartInstance) {
+        chartInstance.data.labels = labels;
+        chartInstance.data.datasets = datasets;
+        chartInstance.update('none');
+        return;
+      }
+
+      chartInstance = new Chart(ctx, {
+        type: 'line',
+        data: { labels, datasets },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          interaction: {
+            mode: 'index',
+            intersect: false
+          },
+          plugins: {
+            legend: {
+              position: 'top',
+              labels: {
+                color: '#d4d4d8',
+                usePointStyle: true,
+                pointStyle: 'circle',
+                padding: 16,
+                font: { family: 'Inter', size: 12, weight: '500' }
+              }
+            },
+            tooltip: {
+              backgroundColor: 'rgba(11, 20, 38, 0.96)',
+              titleColor: '#ffffff',
+              bodyColor: '#e2e8f0',
+              borderColor: '#1d3566',
+              borderWidth: 1,
+              padding: 12,
+              cornerRadius: 12,
+              titleFont: { family: 'Inter', size: 13, weight: '700' },
+              bodyFont: { family: 'Inter', size: 12 },
+              callbacks: {
+                label: function (context) {
+                  if (context.parsed.y === null || context.parsed.y === undefined) return null;
+                  return ` ${context.dataset.label}: ${formatBRL(context.parsed.y)}`;
+                }
+              }
+            }
+          },
+          scales: {
+            x: {
+              grid: { color: 'rgba(29, 53, 102, 0.35)' },
+              ticks: { color: '#94a3b8', font: { family: 'Inter', size: 11 } }
+            },
+            y: {
+              beginAtZero: true,
+              grid: { color: 'rgba(29, 53, 102, 0.35)' },
+              ticks: {
+                color: '#94a3b8',
+                font: { family: 'Inter', size: 11 },
+                callback: function (value) {
+                  if (value >= 1000) {
+                    return 'R$ ' + (value / 1000).toLocaleString('pt-BR', { maximumFractionDigits: 1 }) + 'k';
+                  }
+                  return 'R$ ' + value;
+                }
+              }
+            }
+          }
+        }
+      });
+    }
+
+    // Atualiza apenas a célula de diferença e status de uma linha específica sem perder foco nos inputs
+    function updateRowComputedCells(index) {
+      const d = state.days[index];
+      const diffCell = document.getElementById(`diff-cell-${index}`);
+      const statusCell = document.getElementById(`status-cell-${index}`);
+      const tr = document.getElementById(`row-day-${index}`);
+      if (!diffCell || !statusCell || !tr) return;
+
+      const hasSale = d.realizado !== null && d.realizado !== undefined;
+
+      if (hasSale) {
+        const diff = d.realizado - d.cota;
+        diffCell.textContent = formatSignedBRL(diff);
+        diffCell.className = `px-4 py-2.5 text-right font-semibold ${diff >= 0 ? 'text-emerald-400' : 'text-rose-400'}`;
+
+        if (d.realizado >= d.supercota && d.supercota > 0) {
+          statusCell.innerHTML = `<span class="inline-flex items-center rounded-full bg-emerald-500/15 px-2.5 py-0.5 text-xs font-semibold text-emerald-300 ring-1 ring-inset ring-emerald-500/30">Supercota</span>`;
+          tr.className = 'bg-emerald-950/15 transition hover:bg-[#152647]/55';
+        } else if (d.realizado >= d.cota) {
+          statusCell.innerHTML = `<span class="inline-flex items-center rounded-full bg-sky-500/15 px-2.5 py-0.5 text-xs font-semibold text-sky-300 ring-1 ring-inset ring-sky-400/30">Bateu Cota</span>`;
+          tr.className = 'bg-sky-950/20 transition hover:bg-[#152647]/55';
+        } else {
+          statusCell.innerHTML = `<span class="inline-flex items-center rounded-full bg-rose-500/15 px-2.5 py-0.5 text-xs font-semibold text-rose-300 ring-1 ring-inset ring-rose-500/30">Abaixo</span>`;
+          tr.className = 'bg-rose-950/10 transition hover:bg-[#152647]/55';
+        }
+      } else {
+        diffCell.textContent = '—';
+        diffCell.className = 'px-4 py-2.5 text-right text-slate-500';
+
+        if (state.useGuaranteed && d.garantido > 0) {
+          statusCell.innerHTML = `<span class="inline-flex items-center rounded-full bg-[#0047AB]/45 px-2.5 py-0.5 text-xs font-semibold text-sky-200 ring-1 ring-inset ring-blue-400/35">Garantido</span>`;
+          tr.className = 'bg-[#0047AB]/15 transition hover:bg-[#152647]/55';
+        } else if (d.cota === 0) {
+          statusCell.innerHTML = `<span class="inline-flex items-center rounded-full bg-[#0b1426] px-2.5 py-0.5 text-xs font-medium text-slate-500">Folga / Zero</span>`;
+          tr.className = 'opacity-65 transition hover:bg-[#152647]/55';
+        } else {
+          statusCell.innerHTML = `<span class="inline-flex items-center rounded-full bg-[#0b1426] px-2.5 py-0.5 text-xs font-medium text-slate-400 ring-1 ring-[#1d3566]">Pendente</span>`;
+          tr.className = 'transition hover:bg-[#152647]/55';
+        }
+      }
+    }
+
+    // Renderiza a tabela completa
+    function renderTable() {
+      const tbody = document.getElementById('days-tbody');
+      tbody.innerHTML = '';
+
+      state.days.forEach((d, idx) => {
+        const tr = document.createElement('tr');
+        tr.id = `row-day-${idx}`;
+
+        tr.innerHTML = `
+          <td class="px-4 py-2.5 font-bold text-white">
+            <span class="inline-flex h-7 w-7 items-center justify-center rounded-lg bg-[#0b1426] text-xs font-bold text-sky-200 ring-1 ring-[#1d3566]">
+              ${d.day}
+            </span>
+          </td>
+          <td class="px-4 py-2.5 text-right">
+            <input
+              type="text"
+              inputmode="decimal"
+              data-idx="${idx}"
+              data-field="cota"
+              value="${formatInputVal(d.cota)}"
+              class="table-input w-28 rounded-lg border border-transparent bg-transparent px-2 py-1 text-right text-sm text-slate-300 transition hover:border-[#1d3566] focus:border-sky-400 focus:bg-[#0b1426] focus:text-white"
+            />
+          </td>
+          <td class="px-4 py-2.5 text-right">
+            <input
+              type="text"
+              inputmode="decimal"
+              data-idx="${idx}"
+              data-field="supercota"
+              value="${formatInputVal(d.supercota)}"
+              class="table-input w-28 rounded-lg border border-transparent bg-transparent px-2 py-1 text-right text-sm text-slate-400 transition hover:border-[#1d3566] focus:border-indigo-400 focus:bg-[#0b1426] focus:text-white"
+            />
+          </td>
+          <td class="px-4 py-2.5 text-right">
+            <input
+              type="text"
+              inputmode="decimal"
+              placeholder="0,00"
+              data-idx="${idx}"
+              data-field="realizado"
+              value="${formatInputVal(d.realizado)}"
+              class="table-input sale-input w-32 rounded-lg border border-[#1d3566] bg-[#0b1426] px-2.5 py-1.5 text-right text-sm font-semibold text-emerald-300 placeholder-slate-600 transition focus:border-emerald-400 focus:ring-2 focus:ring-emerald-400/20"
+            />
+          </td>
+          <td class="px-4 py-2.5 text-right">
+            <input
+              type="text"
+              inputmode="decimal"
+              placeholder="0,00"
+              data-idx="${idx}"
+              data-field="garantido"
+              value="${d.garantido > 0 ? formatInputVal(d.garantido) : ''}"
+              class="table-input w-28 rounded-lg border border-[#1d3566]/80 bg-[#0b1426]/80 px-2.5 py-1.5 text-right text-sm font-medium text-sky-300 placeholder-slate-600 transition focus:border-sky-400"
+            />
+          </td>
+          <td id="diff-cell-${idx}" class="px-4 py-2.5 text-right">—</td>
+          <td id="status-cell-${idx}" class="px-4 py-2.5 text-center"></td>
+        `;
+
+        tbody.appendChild(tr);
+        updateRowComputedCells(idx);
+      });
+
+      attachTableListeners();
+    }
+
+    function attachTableListeners() {
+      const inputs = document.querySelectorAll('.table-input');
+      inputs.forEach((input) => {
+        input.addEventListener('input', (e) => {
+          const idx = Number(e.target.dataset.idx);
+          const field = e.target.dataset.field;
+          const val = parseLocaleNumber(e.target.value);
+
+          if (field === 'realizado') {
+            state.days[idx].realizado = val;
+          } else {
+            state.days[idx][field] = val !== null ? val : 0;
+          }
+
+          updateRowComputedCells(idx);
+          updateUI();
+          saveState(false);
+        });
+
+        input.addEventListener('blur', (e) => {
+          const idx = Number(e.target.dataset.idx);
+          const field = e.target.dataset.field;
+          const current = state.days[idx][field];
+          if (field === 'realizado') {
+            e.target.value = current !== null ? formatInputVal(current) : '';
+          } else if (field === 'garantido') {
+            e.target.value = current > 0 ? formatInputVal(current) : '';
+          } else {
+            e.target.value = formatInputVal(current);
+          }
+          saveState(true);
+        });
+
+        // Navegação rápida com Enter para a linha de baixo
+        input.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter') {
+            e.preventDefault();
+            const idx = Number(e.target.dataset.idx);
+            const field = e.target.dataset.field;
+            const nextInput = document.querySelector(`.table-input[data-idx="${idx + 1}"][data-field="${field}"]`);
+            if (nextInput) {
+              nextInput.focus();
+              nextInput.select();
+            } else {
+              e.target.blur();
+            }
+          }
+        });
+      });
+    }
+
+    // Exportar para CSV compatível com Excel PT-BR
+    function exportCSV() {
+      const headers = ['Dia', 'Cota (R$)', 'Supercota (R$)', 'Venda Realizada (R$)', 'Garantido/Previsto (R$)', 'Diferenca Real - Cota (R$)'];
+      const rows = state.days.map((d) => {
+        const real = d.realizado !== null ? numBr.format(d.realizado) : '';
+        const diff = d.realizado !== null ? numBr.format(d.realizado - d.cota) : '';
+        return [
+          d.day,
+          numBr.format(d.cota),
+          numBr.format(d.supercota),
+          real,
+          numBr.format(d.garantido || 0),
+          diff
+        ].join(';');
+      });
+
+      const csvContent = '\uFEFF' + [headers.join(';'), ...rows].join('\n');
+      const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `metas-loja-${new Date().toISOString().slice(0, 10)}.csv`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast('Planilha CSV exportada!');
+    }
+
+    // Exportar backup completo em JSON
+    function exportBackupJSON() {
+      const payload = {
+        app: 'KYW Painel de Metas',
+        version: 1,
+        exportedAt: new Date().toISOString(),
+        state
+      };
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `backup-metas-kyw-${new Date().toISOString().slice(0, 10)}.json`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast('Backup (.JSON) baixado com sucesso!');
+    }
+
+    // Importar backup de arquivo JSON
+    function importBackupJSON(file) {
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (event) => {
+        try {
+          const parsed = JSON.parse(event.target.result);
+          const candidate = parsed && Array.isArray(parsed.days) ? parsed : (parsed && parsed.state ? parsed.state : null);
+
+          if (!candidate || !Array.isArray(candidate.days) || candidate.days.length === 0) {
+            showToast('Arquivo JSON inválido ou incompatível.');
+            return;
+          }
+
+          state.days = candidate.days.map((d, index) => ({
+            day: Number(d.day) || index + 1,
+            cota: Number(d.cota) || 0,
+            supercota: Number(d.supercota) || 0,
+            realizado: d.realizado === null || d.realizado === undefined || d.realizado === '' ? null : Number(d.realizado),
+            garantido: Number(d.garantido) || 0
+          }));
+
+          if (typeof candidate.priorBalance === 'number') {
+            state.priorBalance = candidate.priorBalance;
+            document.getElementById('prior-balance').value = formatInputVal(state.priorBalance);
+          }
+          if (typeof candidate.useGuaranteed === 'boolean') {
+            state.useGuaranteed = candidate.useGuaranteed;
+            document.getElementById('toggle-guaranteed').checked = state.useGuaranteed;
+          }
+          if (candidate.chartMode === 'daily' || candidate.chartMode === 'cumulative') {
+            state.chartMode = candidate.chartMode;
+          }
+
+          renderTable();
+          updateUI();
+          saveState(false);
+          showToast('Backup restaurado com sucesso!');
+        } catch (err) {
+          console.error('Erro ao importar JSON:', err);
+          showToast('Não foi possível ler o arquivo JSON.');
+        }
+      };
+      reader.readAsText(file);
+    }
+
+    // Copiar resumo formatado para WhatsApp / área de transferência
+    function copySummaryText() {
+      const m = calculateMetrics();
+      const lines = [
+        '📊 *Resumo de Metas — KYW*',
+        `• *Total Vendido:* ${formatBRL(m.totalSold)} (${m.pctCota.toFixed(2).replace('.', ',')}% da Cota | ${m.pctSuper.toFixed(2).replace('.', ',')}% da Supercota)`,
+        `• *Falta p/ Cota (${formatBRL(m.totalCota)}):* ${formatBRL(m.remCotaRaw)}${state.useGuaranteed ? ` (c/ garantidos: ${formatBRL(m.remCotaAfterGuar)})` : ''}`,
+        `• *Falta p/ Supercota (${formatBRL(m.totalSuper)}):* ${formatBRL(m.remSuperRaw)}${state.useGuaranteed ? ` (c/ garantidos: ${formatBRL(m.remSuperAfterGuar)})` : ''}`,
+        `• *Diferença vs. Meta (${m.daysWithSalesCount} dia(s) lançado(s)):* ${formatSignedBRL(m.diffPeriodCota)}`,
+        `• *Ritmo Necessário (${m.denomDays} dias livres):* ${formatBRL(m.paceCota)}/dia p/ Cota | ${formatBRL(m.paceSuper)}/dia p/ Supercota`
+      ];
+      const text = lines.join('\n');
+
+      const tempTextarea = document.createElement('textarea');
+      tempTextarea.value = text;
+      tempTextarea.setAttribute('readonly', '');
+      tempTextarea.style.position = 'fixed';
+      tempTextarea.style.left = '-9999px';
+      document.body.appendChild(tempTextarea);
+      tempTextarea.select();
+
+      let copied = false;
+      try {
+        copied = document.execCommand('copy');
+      } catch (err) {
+        copied = false;
+      }
+      document.body.removeChild(tempTextarea);
+
+      if (copied) {
+        showToast('Resumo copiado para a área de transferência!');
+      } else {
+        showToast('Não foi possível copiar automaticamente.');
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      loadState();
+
+      const toggleGuar = document.getElementById('toggle-guaranteed');
+      const priorInput = document.getElementById('prior-balance');
+
+      toggleGuar.checked = state.useGuaranteed;
+      priorInput.value = formatInputVal(state.priorBalance);
+
+      // Alternadores de visão e foco do gráfico
+      const btnDaily = document.getElementById('view-daily');
+      const btnCum = document.getElementById('view-cumulative');
+      const btnFocusCota = document.getElementById('focus-cota');
+      const btnFocusSuper = document.getElementById('focus-super');
+
+      function syncChartButtons() {
+        if (state.chartMode === 'daily') {
+          btnDaily.className = 'rounded-lg bg-[#1d63dc] px-3 py-1.5 text-xs font-semibold text-white transition';
+          btnCum.className = 'rounded-lg px-3 py-1.5 text-xs font-semibold text-slate-400 transition hover:text-slate-200';
+        } else {
+          btnCum.className = 'rounded-lg bg-[#1d63dc] px-3 py-1.5 text-xs font-semibold text-white transition';
+          btnDaily.className = 'rounded-lg px-3 py-1.5 text-xs font-semibold text-slate-400 transition hover:text-slate-200';
+        }
+
+        if (state.chartFocus === 'cota') {
+          btnFocusCota.className = 'rounded-lg bg-[#0047AB] px-3 py-1.5 text-xs font-semibold text-white transition';
+          btnFocusSuper.className = 'rounded-lg px-3 py-1.5 text-xs font-semibold text-slate-400 transition hover:text-slate-200';
+        } else {
+          btnFocusSuper.className = 'rounded-lg bg-[#0047AB] px-3 py-1.5 text-xs font-semibold text-white transition';
+          btnFocusCota.className = 'rounded-lg px-3 py-1.5 text-xs font-semibold text-slate-400 transition hover:text-slate-200';
+        }
+      }
+      syncChartButtons();
+
+      btnFocusCota.addEventListener('click', () => {
+        state.chartFocus = 'cota';
+        syncChartButtons();
+        updateUI();
+        saveState(false);
+      });
+
+      btnFocusSuper.addEventListener('click', () => {
+        state.chartFocus = 'supercota';
+        syncChartButtons();
+        updateUI();
+        saveState(false);
+      });
+
+      btnDaily.addEventListener('click', () => {
+        state.chartMode = 'daily';
+        syncChartButtons();
+        updateUI();
+        saveState(false);
+      });
+
+      btnCum.addEventListener('click', () => {
+        state.chartMode = 'cumulative';
+        syncChartButtons();
+        updateUI();
+        saveState(false);
+      });
+
+      toggleGuar.addEventListener('change', (e) => {
+        state.useGuaranteed = e.target.checked;
+        state.days.forEach((_, idx) => updateRowComputedCells(idx));
+        updateUI();
+        saveState(true);
+      });
+
+      priorInput.addEventListener('input', (e) => {
+        const val = parseLocaleNumber(e.target.value);
+        state.priorBalance = val !== null ? val : 0;
+        updateUI();
+        saveState(false);
+      });
+
+      priorInput.addEventListener('blur', (e) => {
+        e.target.value = formatInputVal(state.priorBalance);
+        saveState(true);
+      });
+
+      document.getElementById('btn-export').addEventListener('click', exportCSV);
+      document.getElementById('btn-export-json').addEventListener('click', exportBackupJSON);
+
+      const fileInput = document.getElementById('input-import-json');
+      document.getElementById('btn-import-json').addEventListener('click', () => fileInput.click());
+      fileInput.addEventListener('change', (e) => {
+        if (e.target.files && e.target.files[0]) {
+          importBackupJSON(e.target.files[0]);
+          e.target.value = '';
+        }
+      });
+
+      document.getElementById('btn-copy-summary').addEventListener('click', copySummaryText);
+
+      document.getElementById('btn-clear-sales').addEventListener('click', () => {
+        askConfirmation(
+          'Zerar vendas realizadas?',
+          'Isso limpará todos os lançamentos da coluna "Venda Realizada" e o saldo anterior, mantendo suas cotas e projeções garantidas.',
+          () => {
+            state.days.forEach((d) => { d.realizado = null; });
+            state.priorBalance = 0;
+            priorInput.value = '0,00';
+            renderTable();
+            updateUI();
+            saveState(true);
+          }
+        );
+      });
+
+      document.getElementById('btn-reset-default').addEventListener('click', () => {
+        askConfirmation(
+          'Restaurar padrão inicial?',
+          'Todos os valores voltarão para a planilha original da loja (com R$ 59.768,00 no Dia 1 e os R$ 175.000,00 garantidos de D20 a D24).',
+          () => {
+            state.days = JSON.parse(JSON.stringify(INITIAL_DAYS));
+            state.priorBalance = 0;
+            state.useGuaranteed = true;
+            toggleGuar.checked = true;
+            priorInput.value = '0,00';
+            renderTable();
+            updateUI();
+            saveState(true);
+          }
+        );
+      });
+
+      renderTable();
+      updateUI();
+    });
+  </script>
+</body>
+</html>
